@@ -11,4 +11,5 @@
 - tugas-10: sistem perpus w/ db conn
 - tugas-10+login: sistem perpus w/ db conn + login
 
+!
 *tugas 2 = tugas 3. tugas 3 = tugas 4. dsb.
